@@ -12,6 +12,7 @@ import {
 import { Link } from '@/i18n/navigation';
 import { useTranslations } from 'next-intl';
 import {
+  FaArrowUpRightFromSquare,
   FaClockRotateLeft,
   FaDiscord,
   FaGithub,
@@ -30,6 +31,7 @@ type MenuItem = {
   href: string;
   icon: JSX.Element;
   disabled?: boolean;
+  external?: boolean;
   separatorBefore?: boolean;
 };
 
@@ -41,8 +43,9 @@ const menu: MenuItem[] = [
   { key: 'gear', href: '/gear', icon: <GiShorts />, disabled: true },
   {
     key: 'changelog',
-    href: '/changelog',
+    href: `${CONFIG.repositoryUrl}/commits/main`,
     icon: <FaClockRotateLeft />,
+    external: true,
     separatorBefore: true,
   },
 ];
@@ -123,27 +126,44 @@ export const Navbar = ({ onClick }: NavbarProps) => {
                 {item.separatorBefore && (
                   <div className="my-1 h-px bg-white/8" />
                 )}
-                <Link
-                  href={item.href}
-                  onClick={
-                    isActive
-                      ? (event) => {
-                          event.preventDefault();
-                          scrollToTop();
-                          onClick?.();
-                        }
-                      : onClick
+                {item.external ? (
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => onClick?.()}
+                    className={`${baseClass} ${activeClass}`}
+                  >
+                    {item.icon}
+                    <span className="truncate">{t(item.key)}</span>
+                    <FaArrowUpRightFromSquare
+                      aria-hidden="true"
+                      className="ml-auto shrink-0 text-xs opacity-50"
+                    />
+                  </a>
+                ) : (
+                  <Link
+                    href={item.href}
+                    onClick={
+                      isActive
                         ? (event) => {
                             event.preventDefault();
-                            onClick(item.href);
+                            scrollToTop();
+                            onClick?.();
                           }
-                        : undefined
-                  }
-                  className={`${baseClass} ${activeClass}`}
-                >
-                  {item.icon}
-                  <span className="truncate">{t(item.key)}</span>
-                </Link>
+                        : onClick
+                          ? (event) => {
+                              event.preventDefault();
+                              onClick(item.href);
+                            }
+                          : undefined
+                    }
+                    className={`${baseClass} ${activeClass}`}
+                  >
+                    {item.icon}
+                    <span className="truncate">{t(item.key)}</span>
+                  </Link>
+                )}
               </Fragment>
             );
           })}
