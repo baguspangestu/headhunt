@@ -45,11 +45,11 @@
     "test:tracker-v3": "tsx tests/tracker-v3.test.ts"
   },
   "dependencies": {
-    "@next/third-parties": "16.4.6",
+    "@next/third-parties": "16.5.0",
     "@opennextjs/cloudflare": "1.20.19",
     "clsx": "^2.1.1",
     "lz-string": "^1.5.0",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "next-intl": "^4.16.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
