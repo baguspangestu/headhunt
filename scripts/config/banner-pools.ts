@@ -272,6 +272,7 @@ export const bannerPoolConfig = {
       id: 'weaponbox_1_6_2',
       img: 'https://web-static.hg-cdn.com/upload/image/20261103/4d486c712d74b1f68db730421238894f.png',
       startAt: '2026-11-05T12:00:00+08:00',
+      endAt: '2027-01-07T05:59:59+08:00',
     },
 
     //!------------
@@ -291,7 +292,7 @@ export const bannerPoolConfig = {
       startAt: '2026-11-25T06:00:00+08:00',
     },
 
-    //? Gilberta
+    //? Gilberta (Rerun)
     {
       id: 'rerun_chr_aglina',
       img: 'https://web-static.hg-cdn.com/upload/image/20261123/354409f0a289a1e41dc2e0da427b031a.png',
@@ -303,6 +304,20 @@ export const bannerPoolConfig = {
       img: 'https://web-static.hg-cdn.com/upload/image/20261123/a5c3ef86e31699240936bd61536cadb1.png',
       startAt: '2026-11-25T06:00:00+08:00',
       endAt: '2026-12-16T11:59:59+08:00',
+    },
+
+    //? Rossi (Rerun)
+    {
+      id: 'rerun_chr_wulfa',
+      img: 'https://web-static.hg-cdn.com/upload/image/20261214/ae2592e20311fc9f9ef1f71ae8fc7c26.png',
+      startAt: '2026-12-16T12:00:00+08:00',
+      endAt: '2027-01-07T05:59:59+08:00',
+    },
+    {
+      id: 'rerun_wpn_wulfa',
+      img: 'https://web-static.hg-cdn.com/upload/image/20261214/808d091e4a419e8f6d8ad10c86633749.png',
+      startAt: '2026-11-25T06:00:00+08:00',
+      endAt: '2027-01-07T05:59:59+08:00',
     },
   ],
 } as const;
