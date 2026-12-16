@@ -76,11 +76,26 @@
   },
   "overrides": {
     "sharp": "$sharp",
-    "glob": "14.0.6",
+    "glob": {
+      ".": "14.0.6",
+      "minimatch": "11.0.10"
+    },
     "terser": "5.51.3",
     "ws": "8.23.0",
+    "@babel/core": {
+      "semver": "6.3.2"
+    },
+    "@babel/helper-compilation-targets": {
+      "semver": "6.3.2"
+    },
+    "eslint-config-next": {
+      "semver": "6.3.2"
+    },
+    "node-exports-info": {
+      "semver": "6.3.2"
+    },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.8"
+      "minimatch": "11.0.10"
     },
     "miniflare@5.20261019.1-beta": {
       "undici": "7.30.1"
