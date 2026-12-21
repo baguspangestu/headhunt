@@ -59,20 +59,20 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
-    "eslint-config-next": "^16.5.0",
-    "eslint-config-prettier": "^10.1.9",
-    "prettier": "^3.10.2",
+    "eslint-config-next": "^16.5.3",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "puppeteer-core": "^26.0.0",
+    "puppeteer-core": "^26.2.0",
     "sharp": "^0.35.6",
     "tailwindcss": "^4",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^5.9.3",
-    "wrangler": "^4.170.0"
+    "wrangler": "^4.175.0"
   },
   "overrides": {
     "sharp": "$sharp",
